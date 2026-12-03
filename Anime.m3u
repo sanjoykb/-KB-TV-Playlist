@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", xxDeath Note S1E11
-https://main.teleghor.online/api/file?key=OTT%20KB%2FAnime%2FDeath%20Note%2F16-20%2F16.mp4
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E11
+https://media.teleghor.online/OTT%20KB/Anime/Death%20Note/Death.Note.S01E11.720p.Multi%5BHindi-English-Japanese%5D.AAC.HEVC.h265.ESub.mkv
 
 #EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E12
 https://media.teleghor.online/OTT%20KB/Anime/Death%20Note/Death.Note.S01E12.720p.Multi%5BHindi-English-Japanese%5D.AAC.HEVC.h265.ESub.mkv
@@ -14,6 +14,21 @@ https://media.teleghor.online/OTT%20KB/Anime/Death%20Note/Death.Note.S01E14.720p
 
 #EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E15
 https://media.teleghor.online/OTT%20KB/Anime/Death%20Note/Death.Note.S01E15.720p.Multi%5BHindi-English-Japanese%5D.AAC.HEVC.h265.ESub.mkv
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E16
+https://main.teleghor.online/api/file?key=OTT%20KB%2FAnime%2FDeath%20Note%2F16-20%2F16.mp4
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E17
+https://main.teleghor.online/api/file?key=OTT%20KB%2FAnime%2FDeath%20Note%2F16-20%2F17.mp4
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E18
+https://main.teleghor.online/api/file?key=OTT%20KB%2FAnime%2FDeath%20Note%2F16-20%2F18.mp4
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E19
+https://main.teleghor.online/api/file?key=OTT%20KB%2FAnime%2FDeath%20Note%2F16-20%2F19.mp4
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E20
+https://main.teleghor.online/api/file?key=OTT%20KB%2FAnime%2FDeath%20Note%2F16-20%2F20.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SK7SrSDn/Jujutsu-Kaisen-Cursed-Energy-Clash.png" group-title="Anime",Jujutsu Kaisen S1E1
 https://kbtv.online/Anime%20Series/Jujutsu%20Kaisen%202020/S1/Jujutsu-Kaisen-S01E01-1080p-Hindi-Dubbed_reencoded.mp4
