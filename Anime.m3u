@@ -109,7 +109,22 @@ https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S2/10/E10.m3u8
 https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S2/11/E11.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/aot%20kb.jpg" group-title="Attack On Titan S2", Attack On Titan S2E12
-https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S2/12/E12.m3u8
+https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S2/12/S02E12.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/aot%20kb.jpg" group-title="Attack On Titan S3", Attack On Titan S3E1
+https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S3/1/S03E01.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/aot%20kb.jpg" group-title="Attack On Titan S3", Attack On Titan S3E2
+https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S3/2/S03E02.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/aot%20kb.jpg" group-title="Attack On Titan S3", Attack On Titan S3E3
+https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S3/3/S03E03.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/aot%20kb.jpg" group-title="Attack On Titan S3", Attack On Titan S3E4
+https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S3/4/S03E04.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/aot%20kb.jpg" group-title="Attack On Titan S3", Attack On Titan S3E5
+https://media.teleghor.online/OTT%20KB/Anime/Attack%20On%20Titan/S3/5/S03E05.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://upload.kbhub.online/files/death%20note.jpg" group-title="Death Note", Death Note S1E11
